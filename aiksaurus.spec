@@ -18,6 +18,11 @@ Source0:	%{name}-%{version}.tar.gz
 Patch0:		aiksaurus-1.2.1-gcc43.patch
 Patch1:		%{name}-1.2.1-fix-str-fmt.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	gnome-common
 BuildRequires:	pkgconfig(gtk+-2.0)
 Requires:	%{name}-data
