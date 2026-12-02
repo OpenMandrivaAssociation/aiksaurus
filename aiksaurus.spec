@@ -10,7 +10,7 @@
 Summary:	An English-language thesaurus library
 Name:		aiksaurus
 Version:	1.2.1
-Release:	11
+Release:	12
 License:	GPLv2+
 Group:		Office
 URL:		https://sourceforge.net/projects/aiksaurus/
